@@ -246,5 +246,4 @@ docs/                        Architecture, decisions, deployment runbook, access
   - [Accessibility](docs/accessibility.md)
   - [List-query benchmark](docs/benchmarks/list-query-indexes/README.md)
   - [Photo memory benchmark](docs/benchmarks/photo-memory/README.md)
-- **Contributors and AI assistants:** [CLAUDE.md](CLAUDE.md)
 - **Licence:** [MIT](LICENSE). Third-party components are listed in [Third-party notices](THIRD-PARTY-NOTICES.md), and the hosted app also serves `/third-party-licenses.txt` for the bundled JavaScript.

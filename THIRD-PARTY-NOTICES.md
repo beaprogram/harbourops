@@ -75,7 +75,7 @@ How each one actually reaches other people (checked on 2026-10-27):
 ## Keeping this current
 
 When adding a dependency:
-1. Check its licence (see [CLAUDE.md](CLAUDE.md)).
+1. Check its licence and its peer and dependency ranges, then pin the exact version and commit the lockfile.
 2. If it is bundled into the frontend, check that it appears in the generated `third-party-licenses.txt`.
 3. If it ships native code or a NOTICE file in the container, copy that file into `/app/licenses` in the `Dockerfile`.
 4. If its code can end up in a CI artifact (as the injected axe-core engine does in Playwright traces), add its licence to the notice step in `ci.yml`.

@@ -33,3 +33,10 @@ e2e/.auth/
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# AI assistant instruction files (kept locally, not published)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.cursor/
