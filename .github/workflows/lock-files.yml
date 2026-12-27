@@ -1,0 +1,39 @@
+name: Write lock files
+
+# Temporary, on this branch only. Not part of any pull request.
+# Lets the official .NET tooling write the lock files for a version change, and shows them on the run page.
+on:
+  push:
+    branches: [temp/nuget-lock-files]
+
+permissions:
+  contents: read
+
+jobs:
+  lock:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+      - name: Update the versions and write new lock files
+        run: |
+          sed -i 's/Version="10\.0\.13"/Version="10.0.16"/' backend/Directory.Packages.props
+          dotnet restore backend/HarbourOps.slnx --force-evaluate
+          dotnet restore backend/HarbourOps.slnx --locked-mode
+      - name: Known vulnerabilities, including transitive packages
+        run: dotnet list backend/HarbourOps.slnx package --vulnerable --include-transitive | tee vulnerable.txt
+      - name: Show the result
+        run: |
+          {
+            echo '```'
+            cat vulnerable.txt
+            git ls-files '*packages.lock.json' | xargs sha256sum
+            echo '```'
+            echo '```diff'
+            git diff --unified=0 -- '*packages.lock.json'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
