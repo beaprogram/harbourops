@@ -73,7 +73,7 @@ Completed work is listed separately from planned work. Every "Done" row names th
 | Protected cookie-encryption keys | Key ring stays in PostgreSQL; new keys are wrapped by a Key Vault key through a managed identity. The hosted configuration refuses to start without it. Startup reports unencrypted keys, with an explicit retirement plan ([§41](decisions.md), [deployment §11](deployment.md#11-data-protection-keys-key-vault-wrapping)) |
 | Deployment | Azure Blob storage adapter (tested on Azurite). Bicep for App Service, PostgreSQL 18, Blob, Key Vault, ACR, Log Analytics, and managed identities. Manual, approval-gated deploy workflow with GitHub OIDC. EF migration bundle as a release step. Least-privilege database role. Runbook, rollback, teardown, and a dated cost estimate (about US$36 a month) |
 | Memory and platform | Measured upload memory, bounded the upload queue, and fixed native memory growth with allocator settings ([benchmark](benchmarks/photo-memory/README.md)). Linux x64 image processing checked under emulation locally and natively in CI |
-| Portfolio presentation | README for reviewers, [case study](portfolio-case-study.md), [demo script](demo-script.md), [interview notes](interview-notes.md), [release checklist](release-checklist.md), new screenshots |
+| Portfolio presentation | README for reviewers, [case study](portfolio-case-study.md), [demo script](demo-script.md), [engineering notes](engineering-notes.md), [release checklist](release-checklist.md), new screenshots |
 
 **Found and fixed along the way:**
 
