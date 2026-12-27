@@ -28,7 +28,7 @@ The production build bundles these packages. Vite writes their licence texts to 
 
 | Component | Licence | Notice |
 | --- | --- | --- |
-| .NET 10 runtime, ASP.NET Core, EF Core and other `Microsoft.*` and `System.*` packages | MIT | Package metadata. Base image `mcr.microsoft.com/dotnet/aspnet:10.0.13-noble-chiseled-extra` (Microsoft's image terms) |
+| .NET 10 runtime, ASP.NET Core, EF Core and other `Microsoft.*` and `System.*` packages | MIT | Package metadata. Base image `mcr.microsoft.com/dotnet/aspnet:10.0.16-noble-chiseled-extra` (Microsoft's image terms) |
 | Npgsql.EntityFrameworkCore.PostgreSQL (and Npgsql) | PostgreSQL License | Package metadata |
 | SkiaSharp, SkiaSharp.NativeAssets.Linux.NoDependencies | MIT. Bundled Skia and codec code is BSD-3-Clause and similar | `/app/licenses/SkiaSharp-LICENSE.txt`, `/app/licenses/SkiaSharp-THIRD-PARTY-NOTICES.txt` |
 | Azure.Storage.Blobs, Azure.Identity, Azure.Core, Azure.Extensions.AspNetCore.DataProtection.Keys, Azure.Security.KeyVault.Keys, Microsoft.Identity.Client | MIT | Package metadata |
