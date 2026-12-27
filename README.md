@@ -129,8 +129,8 @@ Each check passed locally and again in [GitHub Actions run 40544241970](https://
 | Area | Choice (pinned version) |
 | --- | --- |
 | Frontend | React 19.3, TypeScript 6.0 (strict), Vite 8.3, Tailwind CSS 4.3, React Router 8.5, TanStack Query 5, React Hook Form 7 + Zod 4 |
-| Backend | ASP.NET Core 10 (.NET SDK 10.0.402, runtime 10.0.13 LTS), C#, minimal APIs, ASP.NET Core Identity (cookie sessions) |
-| Data | PostgreSQL 18.6 (including full-text search), EF Core 10.0.13, Npgsql EF provider 10.0.3 |
+| Backend | ASP.NET Core 10 (.NET SDK 10.0.402, runtime 10.0.16 LTS), C#, minimal APIs, ASP.NET Core Identity (cookie sessions) |
+| Data | PostgreSQL 18.6 (including full-text search), EF Core 10.0.16, Npgsql EF provider 10.0.3 |
 | Images | SkiaSharp 4.153.1 (MIT) |
 | Azure | Azure.Storage.Blobs 12.30.1, Azure.Identity 1.21.0, Azure.Extensions.AspNetCore.DataProtection.Keys 1.6.5; Bicep templates |
 | Tests | xUnit v3 + Testcontainers (PostgreSQL, Azurite), Vitest 5 + React Testing Library, Playwright 1.64 + @axe-core/playwright 4.14 |

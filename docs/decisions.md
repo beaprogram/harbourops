@@ -759,8 +759,8 @@ Preview and RC releases (.NET 11 RC, TypeScript 7.1 beta, and similar) were excl
 
 | Component | Version | Note |
 | --- | --- | --- |
-| .NET SDK / runtime | 10.0.402 / 10.0.13 | LTS. .NET 11 is still RC |
-| EF Core, ASP.NET Core packages | 10.0.13 | |
+| .NET SDK / runtime | 10.0.402 / 10.0.16 | LTS. Started on 10.0.13. Updated on 2026-12-27 for GHSA-fq9x-gv3c-8fxr, a denial of service in ASP.NET Core Identity |
+| EF Core, ASP.NET Core packages | 10.0.16 | Updated together with the runtime |
 | Npgsql.EntityFrameworkCore.PostgreSQL | 10.0.3 | Requires EF Core `[10.0.4, 11)` |
 | PostgreSQL image | `postgres:18.6-alpine` | |
 | xUnit v3 / Testcontainers | 4.0.2 / 4.16.0 | xUnit v3 runs on Microsoft Testing Platform (`global.json` `test.runner`) |
@@ -768,7 +768,7 @@ Preview and RC releases (.NET 11 RC, TypeScript 7.1 beta, and similar) were excl
 | React / React DOM | 19.3.1 | |
 | Vite / @vitejs/plugin-react | 8.3.5 / 6.1.2 | |
 | Tailwind CSS | 4.3.3 | |
-| React Router | 8.5.0 | `RouterProvider` is imported from `react-router/dom` |
+| React Router | 8.5.5 | `RouterProvider` is imported from `react-router/dom` |
 | TanStack Query | 5.104.5 | |
 | React Hook Form / Zod | 7.91.0 / 4.6.7 | |
 | Vitest / Testing Library | 5.0.5 / 16.3.3 | |

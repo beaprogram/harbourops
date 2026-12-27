@@ -29,7 +29,7 @@ RUN mkdir -p /app/licenses \
 
 # ---- 3. Runtime: non-root, no shell or package manager ----
 # "-extra" adds time-zone data (tzdata) and ICU, needed to write America/Halifax times in CSV exports.
-FROM mcr.microsoft.com/dotnet/aspnet:10.0.13-noble-chiseled-extra AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:10.0.16-noble-chiseled-extra AS runtime
 # The commit being built (the deploy workflow passes the Git SHA); reported by /health/version.
 ARG SOURCE_VERSION=local
 WORKDIR /app
