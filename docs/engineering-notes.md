@@ -1,6 +1,6 @@
-# Interview notes
+# Engineering notes
 
-Short explanations of the parts most worth discussing. Each covers what was done, why, how it's tested, and what it costs. Links point to the full decision.
+Short explanations of the main design problems. Each covers what was done, why, how it's tested, and what it costs. Links point to the full decision.
 
 ## Organization isolation
 

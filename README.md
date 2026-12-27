@@ -233,7 +233,7 @@ docs/                        Architecture, decisions, deployment runbook, access
 - **For reviewers:**
   - [Portfolio case study](docs/portfolio-case-study.md)
   - [Five-minute demo script](docs/demo-script.md)
-  - [Interview notes](docs/interview-notes.md)
+  - [Engineering notes](docs/engineering-notes.md)
 - **Design:**
   - [Architecture](docs/architecture.md)
   - [Decisions and trade-offs](docs/decisions.md), 46 entries, each with its cost
